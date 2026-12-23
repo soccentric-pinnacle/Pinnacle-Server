@@ -47,3 +47,12 @@ make test           # ctest inside Docker
 
 - The baseline includes one skipped DSN-dependent migration test.
 - Live REST/SSE, migrations, authentication, and Client/Server interoperability require configured services.
+
+## License
+
+Dual licensed.
+
+- **AGPL-3.0-only:** free for personal use, education, research and prototyping. You can also ship it if you publish your source as the [AGPL](LICENSE) requires.
+- **Production license:** for products that keep their source closed, contact info@soccentric.com.
+
+Third-party code in this repository keeps its own license.
